@@ -41,7 +41,7 @@
 | Infinite Supplies | Switch | | Your wash and body products never run out, also while your staff works |
 | Free Parts | Switch | | The parts shop charges you, then pays you back at once |
 | Instant Deliveries | Switch | | The truck is there in a few seconds. A second order waits until the first truck is empty |
-| Fast Employees | Switch | 1 to 20 | Shortens the work time of your staff, for every job they start after you switch it on |
+| Fast Employees | Switch | 1 to 20 | Shortens the work time of your staff, for every job they start after you switch it on. A staff perk you earned comes back when you switch it off |
 | Free Upgrade | Push | Office, wash, repair, body, garage, fuel | Builds the next level of that building. **Can't be undone** |
 | No Vehicle Limit | Switch | | Own as many cars as you like |
 
@@ -51,7 +51,7 @@
 |---|---|---|---|
 | Move Speed | Switch | 1 to 10 | Faster walking and running |
 | Jump Height | Switch | 1 to 20 | Higher jumps |
-| Fly Through Walls <kbd>F6</kbd> | Switch | | Look up and walk forward to climb, look down to dive. Turn it off above ground, not inside a wall |
+| Fly Through Walls <kbd>F6</kbd> | Switch | | Look up and walk forward to climb, look down to dive. Turn it off above ground, not inside a wall. Waits while you are in a car |
 | Unlock All Tools | Push | | Scanner, flashlight, odometer tool, customization tool and fuel canister. Hold <kbd>Tab</kbd> to use them |
 | Go to My Car | Push | | Puts you next to your car |
 | Go to Dealership | Push | | Puts you at your office |

@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/banner.jpg" alt="Cheat FM, a cheat menu for Car Dealer Simulator, next to a parked car and the open menu"></p>
 
 <p align="center">
-<img alt="Version 1.1.1, coming soon" src="https://img.shields.io/badge/version%201.1.1-coming%20soon-ffc933?style=flat-square&labelColor=220f0a">
+<img alt="Version 1.2.0, coming soon" src="https://img.shields.io/badge/version%201.2.0-coming%20soon-ffc933?style=flat-square&labelColor=220f0a">
 <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-ff7a2e?style=flat-square&labelColor=220f0a">
 <img alt="Single player only" src="https://img.shields.io/badge/mode-single%20player-1fa595?style=flat-square&labelColor=220f0a">
 </p>
@@ -14,7 +14,14 @@ Cheat FM adds an in-game cheat menu to [Car Dealer Simulator](https://store.stea
 
 ![The menu cleans a rusty, dirty truck, fixes its windshield and adds money](docs/images/demo.webp)
 
-## New in 1.1
+## New in 1.2
+
+- **It checks itself.** After you load a save, the mod checks the main game parts it uses. If a game update moved something, the menu says SOME CHEATS MAY FAIL.
+- **Your own staff perk is safe.** Fast Employees used to delete a perk you had earned. Now you get it back when you switch the cheat off.
+- **Flying and driving don't mix any more.** Fly Through Walls waits while you are in a car.
+- **The menu opens without a hitch** from the second time on.
+
+New in 1.1:
 
 - **Fast Acceleration** replaces Instant Acceleration. You can now steer, brake and reverse, and a slider from 1 to 5 sets the power.
 - **Skip Quest Step** moves a quest on when a cheat already did the work and it keeps waiting.
@@ -29,13 +36,13 @@ Cheat FM adds an in-game cheat menu to [Car Dealer Simulator](https://store.stea
 | | Cheat FM | WeMod |
 |---|---|---|
 | Cheats for this game | **44** | 13 |
-| Play time | **No daily limit** | 2 hours a day for free. No limit with Pro, $7.99 a month |
+| Play time | **No daily limit** | 2 hours a day for free. No limit with Pro, $7.99 a month or $69.99 a year |
 | Running the business | **Win every negotiation, more buyers, no bills, endless supplies, free parts, instant deliveries, faster staff, free upgrades** | Money and reputation |
 | You and the world | **Speed, jump, fly, call your car, go to your car, freeze or skip time** | Speed and jump |
 | While you play | **Nothing else is open** | Its Windows app runs next to the game |
 | Other games | None, it is made for this one | Thousands. If you want cheats for many games, WeMod is the better choice |
 
-<sub>WeMod's numbers are from its [page for this game](https://www.wemod.com/cheats/car-dealer-simulator-trainers), [feature list](https://wand.com/support/en/articles/11934346-wand-pro-features) and [plans](https://wand.com/support/en/articles/11928072-wand-pro-subscription-plans), read on 19 December 2026.</sub>
+<sub>WeMod's numbers are from its [page for this game](https://www.wemod.com/cheats/car-dealer-simulator-trainers), [feature list](https://wand.com/support/en/articles/11934346-wand-pro-features) and [plans](https://wand.com/support/en/articles/11928072-wand-pro-subscription-plans), read on 23 December 2026.</sub>
 
 - **It finds your game.** Steam, other launchers, or any copy you have played before. If all else fails, you show it the exe once.
 - **It comes off clean.** It adds one file and one folder, and one double-click takes both out again.
@@ -153,7 +160,7 @@ Cheats need a loaded save. "Did not work here" means that the thing the cheat ne
 </details>
 
 <details><summary><b>Which game version does it need?</b></summary><br>
-Cheat FM 1.1.1 was made for game version 0.1.0.0 (5272), shown in the corner of the main menu. A game update can break a cheat, because the mod uses the game's own functions by name.
+Cheat FM 1.2.0 was made for game version 0.1.0.0 (5272), shown in the corner of the main menu. A game update can break a cheat, because the mod uses the game's own functions by name. The menu checks itself and tells you.
 </details>
 
 ## What was tested
@@ -170,7 +177,7 @@ Every cheat was tried in the running game, on a copy of a save, on one Windows 1
 | Infinite Supplies, uses before a product runs out | about 24 | still full after 150 |
 | Vandal Stays Away, a visit the game started itself | he comes | sent away in under a second |
 
-Skip Quest Step was tried on a save that was really stuck: ten steps in a row, then saved and loaded again. The save was also loaded five times in a row with every switch on: no crash and no errors. The game has not been tested on a Steam install yet.
+Skip Quest Step was tried on a save that was really stuck: ten steps in a row, then saved and loaded again. The save was also loaded five times in a row with every switch on: no crash and no errors. It has not been tested on a Steam install yet, and the Steam version is newer than the one it was tested with.
 
 **Not possible in this game:** invincibility (you have no health), no police (there are no fines or wanted level) and infinite nitro (the part is only for looks).
 

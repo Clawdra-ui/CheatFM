@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.2.0 (2026-12-23)
+New
+- Self-check: after you load a save, the mod checks the main game parts it uses. If a game update moved something, the menu opens with SOME CHEATS MAY FAIL and the log names it
+
+Fixed
+- Switching some cheats on ran their switch-off step first
+- Fast Employees deleted a staff perk you had earned in the game. It comes back now. A save made with the cheat on keeps the boost for 10 game minutes at most, not two hours
+- Fly Through Walls changed the driver inside a moving car. It waits until you are on foot now, and it puts the game's own flying speed back
+- No Wear or Damage let go of only the last car you drove. The others stayed crash-proof until you loaded a save
+- Better Washing and Fast Bodywork could miss a tool that the game had unloaded and loaded again
+- Closing the menu while dragging a slider left the slider stuck to the mouse
+- One small error switched a cheat off without a word. Now it takes two seconds of errors, and the menu tells you
+
+Better
+- The menu opens at once from the second time on. Before, every opening took a tenth of a second
+- Less work for the game while Vandal Stays Away, Better Washing and Fast Bodywork are on, and fewer writes to the settings file
+- The installer keeps other mods in the same loader, and the uninstaller leaves the loader to them
+- Clear messages when the zip was not unpacked, when Windows does not allow writing, and when a file is in use
+
 ## 1.1.1 (2026-12-19)
 - Instant Acceleration is now Fast Acceleration, and the car stays easy to drive. It adds power, grip and braking instead of throwing the car forward, so steering, brakes, reverse and bumps work as usual
 - A slider from 1 to 5 sets how strong it is
